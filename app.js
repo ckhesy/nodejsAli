@@ -6,7 +6,7 @@ const usersRouter = require('./src/server/routes/users');
 
 const app = express();
 const HOST = '0.0.0.0';
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 8001;
 
 app.use(cors());
 app.use(express.json());
