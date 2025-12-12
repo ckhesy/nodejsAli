@@ -39,11 +39,7 @@ nodejsAli/
 - 可访问的 MySQL（已建表）
 
 数据库（当前代码中的直连配置，位于 `src/server/db.js`）：
-- host: `mysql2.sqlpub.com`
-- port: `3307`
-- user: `user_test_1`
-- password: `JZu3LpDkYvGSSVQj`
-- database: `lxy_test_sql`
+
 
 表结构（已由你在数据库中执行过，如需备查）：
 
